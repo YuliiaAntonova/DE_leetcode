@@ -13,18 +13,21 @@ from typing import List
 
 class Solution:
     def countGoodRectangles(self, rectangles: List[List[int]]) -> int:
-        min_area = []
-        for i in rectangles:
+        count = 0
+        max_size = 0
+        for i, j in rectangles:
+            side = min(i, j)
+            if side > max_size:
+                max_size = side
+                count = 1
+            elif side == max_size:
+                count += 1
+        return count
 
-            min_value = min(i)
-            min_area.append(min_value)
-            print(min_area)
-        maxcount = max(min_area)
-        result = min_area.count(maxcount)
-        return result
 
 
 
 rectangles = [[5,8],[3,9],[5,12],[16,5]]
 res = Solution().countGoodRectangles(rectangles)
+print(res)
 

@@ -14,6 +14,13 @@ class Solution:
                 maxWealth = sum(i)
         return maxWealth
 
+    # def maximumWealth(self, accounts: list[list[int]]) -> int:
+    #     maxWealth = 0
+    #     for i in accounts:
+    #         maxWealth = max(maxWealth, sum(i))
+    #
+    #     return maxWealth
+
 
 res = Solution()
 r = res.maximumWealth([[1,5],[7,3],[3,5]])
