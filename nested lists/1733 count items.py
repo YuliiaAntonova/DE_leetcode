@@ -18,19 +18,21 @@ class Solution:
         }
 
         index = rules[ruleKey]
+        print(index)
         for item in items:
             if item[index] == ruleValue:
                 count += 1
         return count
 
 
-# items = [["phone", "blue", "pixel"], ["computer", "silver", "lenovo"], ["phone", "gold", "iphone"]]
-# ruleKey = "color"
-# ruleValue = "silver"
 
-items = [["phone", "blue", "pixel"], ["computer", "silver", "phone"], ["phone", "gold", "iphone"]]
-ruleKey = "type"
-ruleValue = "phone"
+items = [["phone", "blue", "pixel"], ["computer", "silver", "lenovo"], ["phone", "gold", "iphone"]]
+ruleKey = "color"
+ruleValue = "silver"
+
+# items = [["phone", "blue", "pixel"], ["computer", "silver", "phone"], ["phone", "gold", "iphone"]]
+# ruleKey = "type"
+# ruleValue = "phone"
 res = Solution()
 result = res.countMatches(items, ruleKey, ruleValue)
 print(result)
