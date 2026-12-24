@@ -14,18 +14,14 @@
 
 class Solution:
     def diagonalSum(self, mat: list[list[int]]) -> int:
-        height = len(mat)
-        width = len(mat[0])
 
         sum_diagonal = 0
+        width = len(mat[0])
+        for i in range(len(mat)):
 
-        for i in range(height):
-            for j in range(width):
-                if i == j:
-
-                    sum_diagonal += mat[i][j]
-                    if i != width -1 - j:
-                      sum_diagonal += mat[i][width -1 - j]
+            sum_diagonal += mat[i][i]
+            if i != width - 1 - i:
+                sum_diagonal += mat[i][width - 1 - i]
         return sum_diagonal
 
 
