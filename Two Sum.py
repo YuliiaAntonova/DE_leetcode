@@ -9,16 +9,16 @@ class Solution:
     def twoSum(self, nums, target):
 
         lookup = {}
-        for cnt, num in enumerate(nums):
-            print(cnt, num)
+        for cnt, num in enumerate(nums, start=1): # or without start
+            # print(cnt, num)
             if target - num in lookup:
-                print(lookup[target - num], lookup)
+                # print(lookup[target - num], lookup)
                 return [lookup[target - num], cnt]
             lookup[num] = cnt
 
 
-nums = [4,5,6]
-target = 10
+nums = [1,2,3,4]
+target = 3
 # nums=[5,5]
 # target=10
 # nums=[1,3,4,2]
